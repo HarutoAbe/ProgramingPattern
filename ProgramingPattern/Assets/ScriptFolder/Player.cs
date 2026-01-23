@@ -23,6 +23,7 @@ public interface IDamage
 public class Player : MonoBehaviour
 {
     // ダメージメソッド呼び出し用オブザーバー
+    //　interfaceをリストにしているのは、メソッドのみを呼び出すため（クラスでリストを作ると、.transformが機能してしまう）　
     private List<IDamage> damageObserver = new List<IDamage>();
 
     // プレイヤーHP
