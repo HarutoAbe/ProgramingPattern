@@ -12,6 +12,7 @@ public class ObjectPool<T> where T : Component
     // GameObjectは対象外
     // もうそのオブジェクトを使用しないときは、情報を初期に戻してプールに再登録する
     // Tは複数の型に対応できるもの
+    // whereは、TはComponentを継承している型に制限するという意味
 
     // 生成プレハブ
     private T prefab = null;
